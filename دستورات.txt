@@ -1,0 +1,13 @@
+ریجستری : Computer\HKEY_CURRENT_USER\Software\ServiceControl
+ریجستری : Computer\HKEY_CURRENT_USER\Software\keylogger
+ریجستری : HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+
+اینجا باید یک پوشه ساخته شود  : C:\ProgramData\ServiceControl / keylogger
+جایی که فعالیت ها ثبت میشه : C:\Users\SINA\AppData\Roaming\ServiceControl / keylogger
+
+
+توکن :
+چنل ایدی : 
+
+
+
